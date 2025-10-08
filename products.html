@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>products page</title>
+        <link rel="stylesheet" href="products.css">
+    </head>
+    <body onload="createCard(JSON.parse(localStorage.getItem('products')))">
+
+  <header>
+      <section id="brandName">
+        
+           <h1 >Mega - Mart</h1>
+
+      </section>
+
+      <section id="menus">
+
+          <a href="home.html">Home</a>
+          <a href="products.html">Products</a>
+          <a href="cart.html">Carts</a>
+          <a href="contactUs.html">ContactUS</a>
+          <button>Logout</button>
+
+      </section>
+
+
+ </header>
+
+ <main >
+    <section id="categories">
+    <div onclick="filterProducts('all')">
+        <img src="https://tse4.mm.bing.net/th/id/OIP.w0__yDH3wSWC1BGG7Al1OAAAAA?pid=Api&P=0&h=180" height="60px" width="60px"/>
+        <h6>All</h6>
+    </div>
+    <div onclick="filterProducts('electronics')">
+        <img src="https://tse4.mm.bing.net/th/id/OIP.Q-JSprs55GAqu-LW3slo7wHaFI?pid=Api&P=0&h=180" height="60px" width="60px"/>
+        <h6>Electronics</h6>
+    </div  >
+    <div onclick="filterProducts('cosmetic')">
+         <img src="https://tse2.mm.bing.net/th/id/OIP.VZ1i6-8b99LtqZBwTq4XugHaEK?pid=Api&P=0&h=180" height="60px" width="60px"/>
+        <h6>Cosmotics</h6>
+    </div>
+    <div  onclick="filterProducts(`men's clothing`)">
+         <img src="https://tse3.mm.bing.net/th/id/OIP.4HuHFRUe_qlk9JtcdnigpAHaEK?pid=Api&P=0&h=180" height="60px" width="60px"/>
+        <h6>Mens Cloth</h6>
+    </div>
+    <div  onclick="filterProducts(`women's clothing`)">
+       <img src="https://tse1.mm.bing.net/th/id/OIP.hF7QTj2zZqAf4Mu0SpB6MgHaE_?pid=Api&P=0&h=180" height="60px" width="60px"/>
+        <h6>Womens Cloth</h6>
+    </div>
+    <div  onclick="filterProducts(`kids`)">
+         <img src="https://tse3.mm.bing.net/th/id/OIP.z_CEt49LFZdlfLToxBsnsgHaD3?pid=Api&P=0&h=180" height="60px" width="60px"/>
+        <h6>Kids Wear</h6>
+    </div>
+     <div  onclick="filterProducts('furniture')">
+         <img src="https://tse4.mm.bing.net/th/id/OIP.hvy2yjg2DpAbTLoPLqzVmwHaEo?pid=Api&P=0&h=180" height="60px" width="60px"/>
+        <h6>Furniture</h6>
+    </div>
+    </section>
+
+    <section class="products"></section>
+
+ </main>
+
+ 
+
+        <script src="products.js"></script>
+    </body>
+</html>

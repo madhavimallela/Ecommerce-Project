@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+    <head>
+
+    </head>
+    <body>
+        <h1>local storage</h1>
+        <button onclick="fnUpdate()"> update</button>
+        <button onclick="fnDisplay()">display</button>
+
+        <script>
+            
+            localStorage.setItem("name","madhu");
+
+        function fnUpdate(){
+
+            localStorage.setItem("name","mallela Madhavi")
+
+
+            }
+
+        function fnDisplay(){
+              var value= localStorage.getItem("name");
+            console.log(value);
+
+        }
+     </script>
+    </body>
+</html>

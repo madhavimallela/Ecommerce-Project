@@ -1,0 +1,126 @@
+*{
+   
+    margin:0;
+    padding: 0;
+}
+body{
+     height:1200;
+}
+header{
+    height:70px;
+    background-color: black;
+    display: grid;
+    grid-template-columns: 45% 55%;
+}
+header #brandName{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    
+}
+header #brandName h1{
+    color:mediumvioletred
+}
+header #brandName h1:hover{
+    color: lawngreen;
+    font-size: 40px;
+}
+ 
+header #menus {
+    display: flex;
+    justify-content: flex-end;
+    margin-right: 50px;
+    justify-content: space-around;
+    align-items: center;
+}
+
+#menus a{
+    text-decoration: none;
+    color: aqua;
+}
+#menus a:hover{
+    color:rgb(230, 215, 8);
+    font-size: 25px;
+}
+#menus button{
+    border-radius: 5px; 
+    width: 60px;
+    height:25px;
+    color: red;
+    border:2px solid red
+   
+}
+#menus button:hover{
+    color:aqua;
+    background-color: red;
+    border: 2px solid whitesmoke;
+}
+
+
+#categories{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 50px;
+    height:10%;
+} 
+#categories div:hover{
+    color: blue;
+    font-size: large;
+}
+
+#categories img{
+    border-radius: 50%;
+    box-shadow: 0 0 20px black;
+     margin-bottom: 10px;
+}
+
+#categories img:hover{
+    border:2px solid blue;
+}
+#categories h6{
+    text-align: center;
+}
+
+
+.card{
+   
+    height:300px;
+    width:200px;
+    margin: 20px;
+    text-align: center;
+    
+
+}
+
+.card:hover{
+    width:210px ;
+    height:310px
+}
+.card img{
+    margin-top: 8px;
+}
+.card h3{
+    margin-bottom: 10px;
+    color: blue;
+}
+.card p{
+    margin-bottom: 10px;
+}
+.card button{
+    box-shadow: 0 0 10px black;
+    width: 110px;
+    height: 30px;
+    border-radius: 10px;
+    background-color: blue;
+    color: floralwhite;
+   
+}
+.products{
+    display: flex;
+    width:800px;
+    margin: 30px auto;
+    flex-wrap: wrap;
+    justify-content: space-around;
+
+
+}

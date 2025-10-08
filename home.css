@@ -1,0 +1,85 @@
+
+*{
+   
+    margin:0;
+    padding: 0;
+}
+body{
+     height:100vh;
+}
+header{
+    height:20%;
+    background-color: black;
+    display: grid;
+    grid-template-columns: 45% 55%;
+}
+header #brandName{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    
+}
+header #brandName h1{
+    color:mediumvioletred
+}
+header #brandName h1:hover{
+    color: lawngreen;
+    font-size: 40px;
+}
+ 
+header #menus {
+    display: flex;
+    justify-content: flex-end;
+    margin-right: 50px;
+    justify-content: space-around;
+    align-items: center;
+}
+
+#menus a{
+    text-decoration: none;
+    color: aqua;
+}
+#menus a:hover{
+    color:rgb(230, 215, 8);
+    font-size: 25px;
+}
+#menus button{
+    border-radius: 5px; 
+    width: 60px;
+    height:25px;
+    color: red;
+    border:2px solid red
+   
+}
+#menus button:hover{
+    color:aqua;
+    background-color: red;
+    border: 2px solid whitesmoke;
+}
+
+main{
+    height:80%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+     background:linear-gradient(45deg,rgba(0,0,0,0.7),rgba(0,0,0,0.7)),
+      url("https://tse4.mm.bing.net/th/id/OIP.EE_ndsO6kcX6VmcLnBW97gHaEJ?pid=Api&P=0&h=180");
+     background-size: cover;
+     background-position: center;
+     background-repeat: no-repeat;
+    text-align: center;
+   color: black;
+    
+}
+main h1{
+    color: rgb(255, 51, 0);
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+main p{
+    width: 70%;
+   color: aliceblue;
+   
+}
